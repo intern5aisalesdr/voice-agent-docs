@@ -1,0 +1,16 @@
+{
+  "theme": "default",
+  "securityLevel": "loose",
+  "htmlLabels": false,
+  "flowchart": {
+    "htmlLabels": false,
+    "curve": "basis"
+  },
+  "state": {
+    "htmlLabels": false
+  },
+  "themeVariables": {
+    "fontFamily": "Arial, sans-serif",
+    "fontSize": "16px"
+  }
+}
